@@ -57,8 +57,6 @@ For my initial use case, I focused on Nash, a delivery orchestration platform, t
 
 Some of the opportunities identified included:
 
-- **Shopify:** Expand merchant reach through fulfillment and delivery integrations.
-- **Stripe:** Explore opportunities to connect checkout with delivery orchestration.
 - **Coco Robotics:** Introduce additional autonomous delivery capabilities.
 - **Perplexity:** Explore how AI-driven shopping experiences could connect with delivery infrastructure.
 
