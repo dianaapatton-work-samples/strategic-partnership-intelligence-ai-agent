@@ -1,6 +1,6 @@
 # Strategic Partnership Intelligence AI Agent
 
-## Why I Built This
+## Why I Built  
 
 Having spent most of my career in strategic partnerships and marketplace management, I know how much time goes into researching potential partners, keeping up with market developments and figuring out which opportunities are worth pursuing.
 
